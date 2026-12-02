@@ -1,0 +1,6 @@
+out/
+stills/
+events.json
+mix.wav
+voices/*.wav
+*.mp4
